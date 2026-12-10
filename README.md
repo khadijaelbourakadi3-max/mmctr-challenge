@@ -3,7 +3,7 @@
 Embeddings multimodaux d'items et prédiction de clics (CTR) sur MicroLens-1M.
 Page du challenge : https://erel-mir.github.io/challenge/mmctr-track2/
 
-![Graphical abstract](docs/graphical_abstract.svg)
+
 
 ## Architecture
 
