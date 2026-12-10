@@ -1,0 +1,12 @@
+# données et sorties volumineuses : ne jamais commiter
+data/
+work/
+*.parquet
+*.npy
+*.pt
+*.zip
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
